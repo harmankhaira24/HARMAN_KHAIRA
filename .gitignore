@@ -1,0 +1,21 @@
+# Allow-list approach: ignore everything in the project root by default so
+# private CVs, marksheets, offer letters, raw PDFs, and source originals
+# stored alongside the website are never accidentally committed to GitHub.
+/*
+
+# Track only the public portfolio website files and folders
+!/.gitignore
+!/README.md
+!/index.html
+!/css/
+!/js/
+!/assets/
+
+# Ignore OS and editor metadata anywhere in the repository
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

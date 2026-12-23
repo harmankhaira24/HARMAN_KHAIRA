@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harman Khaira (Harmanjit Kaur Khaira) — Computer Science and Engineering student at Lovely Professional University and aspiring software developer. Explore projects, certifications, leadership, and creative work." />
+  <meta name="author" content="Harman Khaira" />
+  <title>Harman Khaira — Computer Science &amp; Engineering Student | Aspiring Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle paper noise texture (static, pointer-events: none) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Fixed Editorial HUD Header -->
+  <header class="hud" id="hud">
+    <div class="hud-top">
+      <a href="#home" class="logo" aria-label="Harman Khaira — Back to top">
+        HARMAN KHAIRA<sup>&reg;</sup>
+      </a>
+
+      <nav class="hud-nav" aria-label="Primary navigation">
+        <a href="#about" data-nav="about">About</a>
+        <a href="#education" data-nav="education">Education</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#certifications" data-nav="certifications">Certifications</a>
+        <a href="#creative" data-nav="creative">Creative</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawerBackdrop"></div>
+    <nav class="mobile-drawer-panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer-head">
+        <span class="mono label"><span class="idx">(00)</span> &mdash; NAVIGATION</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close navigation menu">&times;</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#home"><span class="idx">01</span> Home</a>
+        <a href="#about"><span class="idx">02</span> About Me</a>
+        <a href="#education"><span class="idx">03</span> Education</a>
+        <a href="#skills"><span class="idx">04</span> Technical Skills</a>
+        <a href="#creative-skills"><span class="idx">05</span> Creative Skills</a>
+        <a href="#experience"><span class="idx">06</span> Experience</a>
+        <a href="#internships"><span class="idx">07</span> Internships</a>
+        <a href="#projects"><span class="idx">08</span> Projects</a>
+        <a href="#certifications"><span class="idx">09</span> Certifications</a>
+        <a href="#achievements"><span class="idx">10</span> Achievements</a>
+        <a href="#goals"><span class="idx">11</span> Future Goals</a>
+        <a href="#creative"><span class="idx">12</span> Creative Portfolio</a>
+        <a href="#contact"><span class="idx">13</span> Contact</a>
+      </div>
+      <div class="mobile-drawer-foot">
+        <a href="mailto:harmankhaira202114@gmail.com">harmankhaira202114@gmail.com</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Fixed Bottom-Right Scroll Progress Rail -->
+  <div class="hud-br" id="hudProgress" aria-hidden="true">
+    <span class="mono hud-pct" id="scrollPct">00 %</span>
+    <span class="hud-rail">
+      <span class="hud-rail-fill" id="scrollBar"></span>
+    </span>
+  </div>
+
+  <main id="main">
+    <!-- ===================================================
+         SECTION 1 — HOME / HERO
+         =================================================== -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <!-- Giant red watermark behind cutout portrait -->
+      <div class="hero-back" aria-hidden="true">
+        <div class="giant">HARMAN KHAIRA</div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-hi">
+            Hi, I&rsquo;m <b>Harmanjit Kaur Khaira</b> &mdash; <span class="mono red-text">CSE &rsquo;29</span>
+          </p>
+
+          <h1 class="hero-title">
+            <span class="line-ink">ASPIRING</span>
+            <span class="line-red">DEVELOPER.</span>
+          </h1>
+
+          <p class="hero-subtitle mono">
+            Computer Science and Engineering Student <span class="sep">|</span> Aspiring Software Developer
+          </p>
+
+          <p class="hero-desc">
+            B.Tech CSE student at Lovely Professional University building practical software with Python, C/C++, SQL, and IoT &mdash; while exploring AI, managing large-scale campus teams, and creating visual stories.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#about" class="btn btn-red">
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span class="btn-label">Portfolio</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7l10 10"></path>
+                <path d="M17 7v10H7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-line">
+              <span class="btn-fill" aria-hidden="true"></span>
+              <span class="btn-label">Get in touch</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Profile links">
+            <a href="https://www.linkedin.com/in/harmankhaira24/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/harmankhaira24" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.21 10.21 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://unstop.com/u/harmakha67239" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Unstop profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5v9a7 7 0 0 0 14 0V5"/></svg>
+              <span>Unstop</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-wrap">
+            <img
+              src="assets/images/harman-hero-character.png"
+              alt="Illustrated character of Harman Khaira working on a tablet with a stylus"
+              class="hero-portrait"
+              width="1254"
+              height="1254"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint mono" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="hint-line"></span>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 2 — ABOUT ME
+         =================================================== -->
+    <section class="section about-section" id="about">
+      <div class="about-glow" aria-hidden="true"></div>
+      <div class="container split-grid about-grid">
+        <div class="about-visual reveal">
+          <div class="editorial-card">
+            <span class="mono label"><span class="idx">PROFILE</span> &mdash; QUICK FACTS</span>
+            <h3 class="editorial-name">HARMANJIT KAUR<br /><span class="red-text">KHAIRA</span></h3>
+            <dl class="facts-list">
+              <div>
+                <dt class="mono">DEGREE</dt>
+                <dd>B.Tech, Computer Science &amp; Engineering</dd>
+              </div>
+              <div>
+                <dt class="mono">UNIVERSITY</dt>
+                <dd>Lovely Professional University, Phagwara</dd>
+              </div>
+              <div>
+                <dt class="mono">BATCH</dt>
+                <dd>2025 &ndash; 2029</dd>
+              </div>
+              <div>
+                <dt class="mono">FOCUS</dt>
+                <dd>Software Dev &middot; AI / ML &middot; Creative Tech</dd>
+              </div>
+              <div>
+                <dt class="mono">LANGUAGES</dt>
+                <dd>English &middot; Punjabi (Native) &middot; Hindi</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="about-col reveal">
+          <p class="mono label"><span class="idx">(01)</span> &mdash; ABOUT ME</p>
+          <h2 class="manifesto">
+            Computer Science undergrad focused on building <span class="red-text">practical</span> software, exploring <span class="red-text">AI &amp; ML</span>, and blending engineering with <span class="red-text">creative</span> storytelling.
+          </h2>
+          <p class="body-copy">
+            I am a B.Tech Computer Science and Engineering student at Lovely Professional University (2025&ndash;2029) with a growing foundation in Python, C, C++, HTML, CSS, SQL, databases, and Arduino/IoT systems. Alongside coursework and hands-on projects, I actively pursue structured certifications across artificial intelligence, cybersecurity, software engineering, and digital design.
+          </p>
+          <p class="body-copy">
+            Beyond code, I serve as an NSS Volunteer and campus leader &mdash; coordinating events, speaking at outreach sessions, and documenting real-world community work through photography and short-form video. I believe consistent learning and honest execution turn curiosity into reliable skill.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card tilt-card">
+              <div class="stat-num">7.20</div>
+              <div class="mono stat-label">B.TECH CGPA &middot; LPU</div>
+            </div>
+            <div class="stat-card tilt-card">
+              <div class="stat-num"><span class="red-text">10</span>+</div>
+              <div class="mono stat-label">COMMUNITY &amp; NSS ACTIVITIES</div>
+            </div>
+            <div class="stat-card tilt-card">
+              <div class="stat-num"><span class="red-text">20</span>+</div>
+              <div class="mono stat-label">VERIFIED CREDENTIALS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 3 — EDUCATION
+         =================================================== -->
+    <section class="section journey-section" id="education">
+      <div class="container split-grid journey-grid">
+        <div class="journey-back-col" aria-hidden="true">
+          <div class="year-odo">2025</div>
+          <div class="year-odo year-odo-sub">&ndash;2029</div>
+          <p class="mono year-caption">ACADEMIC TIMELINE &middot; PUNJAB, INDIA</p>
+        </div>
+
+        <div class="journey-col">
+          <div class="reveal">
+            <p class="mono label"><span class="idx">(02)</span> &mdash; EDUCATION</p>
+            <h2 class="sec-title">
+              ACADEMIC <span class="red-text">FOUNDATION.</span>
+            </h2>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-rail" aria-hidden="true"></div>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node on" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">2025 &ndash; 2029</span>
+                <span>&middot;</span>
+                <span>PURSUING</span>
+              </div>
+              <h3>Lovely Professional University</h3>
+              <p class="timeline-role">B.Tech &mdash; Computer Science and Engineering</p>
+              <p class="timeline-desc">
+                School of Computing and Artificial Intelligence, Phagwara, Punjab. Core focus on programming, software development, database systems, networking, and AI fundamentals. Current CGPA: <strong>7.20</strong> (per latest results).
+              </p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">2024 &ndash; 2025</span>
+                <span>&middot;</span>
+                <span>CLASS XII (CBSE)</span>
+              </div>
+              <h3>Cambridge International School</h3>
+              <p class="timeline-role">Senior Secondary &mdash; Science (Non-Medical) &middot; <strong>84%</strong></p>
+              <p class="timeline-desc">
+                Subhanpur Road, Kapurthala, Punjab. Subjects: English Core (84), Physics (77), Economics (89), Mathematics (75), and Information Technology (95). Aggregate: <strong>420 / 500 (84.0%)</strong>.
+              </p>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">2022 &ndash; 2023</span>
+                <span>&middot;</span>
+                <span>CLASS X (CBSE)</span>
+              </div>
+              <h3>Cambridge International School</h3>
+              <p class="timeline-role">Secondary School Examination &middot; <strong>88.8%</strong></p>
+              <p class="timeline-desc">
+                Subhanpur Road, Kapurthala, Punjab. Strong foundation in Information Technology (96), Science (89), Social Science (88), English (86), and Punjabi (85). Best-of-five aggregate: <strong>444 / 500 (88.8%)</strong>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 4 — TECHNICAL SKILLS
+         =================================================== -->
+    <section class="section skills-section" id="skills">
+      <div class="orbit-backdrop" aria-hidden="true">
+        <div class="orbit-ring"></div>
+      </div>
+
+      <div class="container">
+        <div class="skills-head reveal">
+          <p class="mono label"><span class="idx">(03)</span> &mdash; TECHNICAL SKILLS</p>
+          <h2 class="sec-title">
+            EVERYTHING IN <span class="red-text">ORBIT.</span>
+          </h2>
+          <p class="body-copy skills-intro">
+            Verified tools, languages, and foundations developed through university coursework, hands-on projects, and certified learning.
+          </p>
+        </div>
+
+        <!-- Visual pill constellation echoing the reference toolkit orbit -->
+        <div class="skill-cloud reveal" aria-label="Core technical skills">
+          <span class="o-tag o-solid">Python</span>
+          <span class="o-tag o-ghost">C</span>
+          <span class="o-tag o-solid">C++</span>
+          <span class="o-tag o-ghost">HTML5</span>
+          <span class="o-tag o-solid">CSS3</span>
+          <span class="o-tag o-ghost">SQL</span>
+          <span class="o-tag o-solid">DBMS</span>
+          <span class="o-tag o-ghost">Arduino</span>
+          <span class="o-tag o-solid">IoT Systems</span>
+          <span class="o-tag o-ghost">Git</span>
+          <span class="o-tag o-solid">GitHub</span>
+          <span class="o-tag o-ghost">VS Code</span>
+          <span class="o-tag o-solid">Generative AI</span>
+          <span class="o-tag o-ghost">Prompt Engineering</span>
+          <span class="o-tag o-solid">Streamlit</span>
+        </div>
+
+        <!-- Grouped category cards (no fake proficiency bars/percentages) -->
+        <div class="skill-groups">
+          <article class="skill-group reveal">
+            <span class="mono idx">01 /</span>
+            <h3>Programming &amp; Web</h3>
+            <p class="group-desc">Core languages and markup used for coursework, problem-solving, and web interfaces.</p>
+            <div class="chip-row">
+              <span class="chip">Python</span>
+              <span class="chip">C</span>
+              <span class="chip">C++</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="mono idx">02 /</span>
+            <h3>Databases &amp; Tools</h3>
+            <p class="group-desc">Relational data fundamentals, version control workflows, and everyday dev tooling.</p>
+            <div class="chip-row">
+              <span class="chip">SQL</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="mono idx">03 /</span>
+            <h3>Hardware &amp; IoT</h3>
+            <p class="group-desc">Microcontroller-based prototyping and sensor-driven automation systems.</p>
+            <div class="chip-row">
+              <span class="chip">Arduino</span>
+              <span class="chip">IoT Fundamentals</span>
+              <span class="chip">Sensor Integration</span>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <span class="mono idx">04 /</span>
+            <h3>AI &amp; Foundations</h3>
+            <p class="group-desc">Introductory machine learning concepts, generative AI, cybersecurity, and networking basics.</p>
+            <div class="chip-row">
+              <span class="chip">AI &amp; GenAI Fundamentals</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">Agentic AI Basics</span>
+              <span class="chip">Networking Basics</span>
+              <span class="chip">Cybersecurity Basics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Signature angled red marquee tape -->
+      <div class="tape-wrap" aria-hidden="true">
+        <div class="tape-red">
+          <div class="tape-track">
+            <span>PYTHON</span><span class="star">&#10022;</span>
+            <span>C / C++</span><span class="star">&#10022;</span>
+            <span>HTML &amp; CSS</span><span class="star">&#10022;</span>
+            <span>SQL &amp; DBMS</span><span class="star">&#10022;</span>
+            <span>ARDUINO &amp; IOT</span><span class="star">&#10022;</span>
+            <span>GIT &amp; GITHUB</span><span class="star">&#10022;</span>
+            <span>GENERATIVE AI</span><span class="star">&#10022;</span>
+            <span>PYTHON</span><span class="star">&#10022;</span>
+            <span>C / C++</span><span class="star">&#10022;</span>
+            <span>HTML &amp; CSS</span><span class="star">&#10022;</span>
+            <span>SQL &amp; DBMS</span><span class="star">&#10022;</span>
+            <span>ARDUINO &amp; IOT</span><span class="star">&#10022;</span>
+            <span>GIT &amp; GITHUB</span><span class="star">&#10022;</span>
+            <span>GENERATIVE AI</span><span class="star">&#10022;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 5 — PROFESSIONAL & CREATIVE SKILLS
+         =================================================== -->
+    <section class="section soft-skills-section" id="creative-skills">
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(04)</span> &mdash; PROFESSIONAL &amp; CREATIVE SKILLS</p>
+          <h2 class="sec-title">BEYOND THE <span class="red-text">SYNTAX.</span></h2>
+        </div>
+
+        <div class="soft-grid">
+          <article class="soft-item reveal">
+            <span class="mono idx">01</span>
+            <div>
+              <h3>Communication</h3>
+              <p>Clear presentation, public speaking, educational outreach, and stakeholder coordination across events and MUN conferences.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">02</span>
+            <div>
+              <h3>Teamwork &amp; Leadership</h3>
+              <p>Coordinated a 60-member management team at CISMUN&rsquo;26 and collaborated regularly across NSS volunteer units.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">03</span>
+            <div>
+              <h3>Event Coordination</h3>
+              <p>On-ground logistics, scheduling, guest protocol, and cross-team execution for conferences and university programmes.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">04</span>
+            <div>
+              <h3>Creative Problem-Solving</h3>
+              <p>Approaching both technical prototypes and real-world organisational challenges with adaptability and structured thinking.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">05</span>
+            <div>
+              <h3>Photography</h3>
+              <p>Event coverage, visual documentation, and composition for LPU NSS and personal creative work.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">06</span>
+            <div>
+              <h3>Visual Storytelling</h3>
+              <p>Crafting cohesive narratives through framing, short-form reels, and thoughtful post-production.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">07</span>
+            <div>
+              <h3>Content Creation</h3>
+              <p>End-to-end planning, filming, and editing of multimedia assets for digital and campus platforms.</p>
+            </div>
+          </article>
+          <article class="soft-item reveal">
+            <span class="mono idx">08</span>
+            <div>
+              <h3>Social Media Content Creation</h3>
+              <p>Developing platform-ready posts and reels backed by certified knowledge in strategy and design tools (Canva, Adobe, VN).</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="tools-strip reveal">
+          <span class="mono label">CREATIVE TOOLS &rarr;</span>
+          <span class="chip">Canva</span>
+          <span class="chip">Adobe Premiere Pro</span>
+          <span class="chip">VN Video Editor</span>
+          <span class="chip">Reels &amp; Short-Form Video</span>
+          <span class="chip">Event Photography</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 6 — EXPERIENCE & LEADERSHIP
+         =================================================== -->
+    <section class="section exp-section" id="experience">
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(05)</span> &mdash; EXPERIENCE &amp; LEADERSHIP</p>
+          <h2 class="sec-title">LEADING IN <span class="red-text">ACTION.</span></h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="timeline exp-timeline">
+            <div class="timeline-rail" aria-hidden="true"></div>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node on" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">JAN 2026 &ndash; PRESENT</span>
+                <span>&middot;</span>
+                <span>LOVELY PROFESSIONAL UNIVERSITY</span>
+              </div>
+              <h3>NSS Volunteer &amp; Social Media Content Creator</h3>
+              <p class="timeline-role">National Service Scheme (NSS) &mdash; Photography &amp; Outreach</p>
+              <ul class="exp-list">
+                <li>Participated in <strong>10+</strong> community-service, educational, public awareness, and youth-engagement initiatives including blood donation drives, medical camps, plantation drives, and health &amp; drug-awareness campaigns.</li>
+                <li>Facilitated government-school outreach under the <strong>Gyandeep Project</strong>, conducting educational and awareness sessions for <strong>30+ students</strong> per session.</li>
+                <li>Managed photography, event coverage, and social media visual documentation for the official LPU NSS page (June 2026 &ndash; Present).</li>
+                <li>Completed the <strong>Seven Day Special Camp Summer Season</strong> (11&ndash;18 June 2026), contributing to debates, Youth Parliament, cultural sessions, and outreach.</li>
+              </ul>
+              <div class="inline-doc-links">
+                <button type="button" class="doc-btn" data-cert-src="assets/certificates/lpu-nss-summercamp-2026.jpg" data-cert-title="Seven Day Special Camp Summer Season" data-cert-issuer="LPU NSS, Student Welfare Wing" data-cert-date="11–18 Jun 2026">View Summer Camp Cert &#8599;</button>
+                <button type="button" class="doc-btn" data-cert-src="assets/certificates/lpu-nss-gyandeep-aug22.jpg" data-cert-title="Gyandeep Project of LPU NSS" data-cert-issuer="LPU NSS, Student Welfare Wing" data-cert-date="22 Aug 2026">View Gyandeep Cert &#8599;</button>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">20&ndash;21 NOV 2026</span>
+                <span>&middot;</span>
+                <span>EVENT PROTOCOL</span>
+              </div>
+              <h3>Protocol Officer</h3>
+              <p class="timeline-role">Bharat Innovation Challenge 2.0 (2026)</p>
+              <ul class="exp-list">
+                <li>Served as designated Protocol Officer for <strong>Mr. Amresh Singh</strong> (General Manager &amp; ICML Head, ITC Limited Foods Division).</li>
+                <li>Facilitated formal interactions, scheduling, and hospitality standards with industry leaders and distinguished guests throughout the event.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-meta mono">
+                <span class="red-text">MAY &ndash; JUL 2026</span>
+                <span>&middot;</span>
+                <span>CONFERENCE: 18&ndash;19 JUL 2026</span>
+              </div>
+              <h3>Management Executive &amp; Campus Ambassador</h3>
+              <p class="timeline-role">CISMUN&rsquo;26 (CISMUN 1.0 &mdash; Cambridge International School MUN, Kapurthala)</p>
+              <ul class="exp-list">
+                <li><strong>Management Executive:</strong> Coordinated a <strong>60-member team</strong> across logistics, task delegation, and on-ground operations for a conference with <strong>600+ participants</strong>.</li>
+                <li><strong>Campus Ambassador:</strong> Supported outreach and student engagement across <strong>5+ schools</strong> to promote registrations and conference participation.</li>
+              </ul>
+              <div class="inline-doc-links">
+                <button type="button" class="doc-btn" data-cert-src="assets/certificates/cismun-management-executive.jpg" data-cert-title="CISMUN 1.0 — Management Executive" data-cert-issuer="Cambridge International School, Kapurthala" data-cert-date="18–19 Jul 2026">Management Executive Cert &#8599;</button>
+                <button type="button" class="doc-btn" data-cert-src="assets/certificates/cismun-campus-ambassador.jpg" data-cert-title="CISMUN 1.0 — Campus Ambassador" data-cert-issuer="Cambridge International School, Kapurthala" data-cert-date="18–19 Jul 2026">Campus Ambassador Cert &#8599;</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 7 — INTERNSHIPS
+         =================================================== -->
+    <section class="section internship-section" id="internships">
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(06)</span> &mdash; INTERNSHIPS</p>
+          <h2 class="sec-title">UPCOMING <span class="red-text">EXPERIENCE.</span></h2>
+          <p class="body-copy">
+            Two upcoming internship opportunities scheduled to begin in January 2027.
+          </p>
+        </div>
+
+        <div class="internships-grid">
+          <!-- Internship 1 — MSSquare Technologies -->
+          <article class="offer-card reveal">
+            <div class="offer-top">
+              <span class="status-badge status-offer">
+                <span class="status-dot" aria-hidden="true"></span>
+                UPCOMING
+              </span>
+              <span class="mono offer-date">START DATE: 05 JAN 2027</span>
+            </div>
+
+            <div class="offer-body">
+              <div>
+                <h3>Machine Learning Intern</h3>
+                <p class="offer-org">MSSquare Technologies</p>
+                <p class="body-copy">
+                  Upcoming three-month Machine Learning internship combining structured learning and guided real-world project exposure. Planned focus areas include Python for machine learning, data preprocessing, exploratory data analysis, supervised and unsupervised learning, model evaluation, deep learning, and NLP.
+                </p>
+              </div>
+
+              <div class="offer-meta-box mono">
+                <div>
+                  <span>STATUS</span>
+                  <strong>UPCOMING</strong>
+                </div>
+                <div>
+                  <span>ROLE</span>
+                  <strong>Machine Learning Intern</strong>
+                </div>
+                <div>
+                  <span>START DATE</span>
+                  <strong>5 January 2027</strong>
+                </div>
+                <div>
+                  <span>DURATION</span>
+                  <strong>3 months</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Internship 2 — Sapphire IQ Innovations Pvt. Ltd. -->
+          <article class="offer-card reveal">
+            <div class="offer-top">
+              <span class="status-badge status-offer">
+                <span class="status-dot" aria-hidden="true"></span>
+                UPCOMING
+              </span>
+              <span class="mono offer-date">START DATE: 01 JAN 2027</span>
+            </div>
+
+            <div class="offer-body">
+              <div>
+                <h3>AI / ML Intern</h3>
+                <p class="offer-org">Sapphire IQ Innovations Pvt. Ltd.</p>
+                <p class="body-copy">
+                  Upcoming AI/ML internship focused on working on assigned projects and contributing to real-time tasks under team guidance. Involves collaborating with mentors while gaining practical exposure to industry workflows, tools, and professional work environments.
+                </p>
+              </div>
+
+              <div class="offer-meta-box mono">
+                <div>
+                  <span>STATUS</span>
+                  <strong>UPCOMING</strong>
+                </div>
+                <div>
+                  <span>ROLE</span>
+                  <strong>AI / ML Intern</strong>
+                </div>
+                <div>
+                  <span>START DATE</span>
+                  <strong>1 January 2027</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 8 — PROJECTS (Reference Work Grid + Red Panels)
+         =================================================== -->
+    <section class="section work-section" id="projects">
+      <div class="work-floor" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="work-head reveal">
+          <div>
+            <p class="mono label"><span class="idx">(07)</span> &mdash; SELECTED PROJECTS</p>
+            <h2 class="sec-title">THINGS I&rsquo;VE <span class="red-text">BUILT.</span></h2>
+          </div>
+          <div class="work-counter" aria-hidden="true">
+            <span class="counter-big">02</span>
+            <span class="mono counter-sub">VERIFIED PROJECTS</span>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 01 — AirIndex India -->
+          <article class="project-card reveal">
+            <div class="card-info">
+              <div class="card-top mono">
+                <span class="red-text">01</span>
+                <span>&middot;</span>
+                <span>DATA &amp; ML DASHBOARD</span>
+              </div>
+              <h3>AirIndex India</h3>
+              <p class="card-problem">
+                <strong>Problem:</strong> Comparing domestic flight pricing trends and anticipating fare shifts across Indian routes is difficult from raw booking listings.
+              </p>
+              <p class="card-desc">
+                An airfare intelligence and prediction dashboard built with Python, machine learning, and Streamlit to analyze fare patterns and surface structured predictions through an interactive interface.
+              </p>
+              <ul class="card-features">
+                <li><strong>Key features:</strong> Interactive dashboard UI, airfare trend exploration, and ML-powered fare prediction workflow.</li>
+                <li><strong>Contribution:</strong> Project concept, Python/Streamlit application implementation, and analytical presentation.</li>
+              </ul>
+              <div class="chip-row">
+                <span class="chip">Python</span>
+                <span class="chip">Machine Learning</span>
+                <span class="chip">Streamlit</span>
+              </div>
+              <p class="card-note mono">Repository link &amp; live screenshots pending upload.</p>
+            </div>
+
+            <div class="card-vis" aria-hidden="true">
+              <div class="vis-inner">
+                <div class="vis-top mono">
+                  <span>AIRINDEX // INDIA</span>
+                  <span>STREAMLIT APP</span>
+                </div>
+                <div class="vis-gauge">
+                  <svg viewBox="0 0 220 120" class="gauge-svg">
+                    <path d="M 20 105 A 90 90 0 0 1 200 105" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="14" stroke-linecap="round" />
+                    <path d="M 20 105 A 90 90 0 0 1 174 44" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" />
+                  </svg>
+                  <div class="vis-gauge-label">
+                    <span class="vis-big">ML</span>
+                    <span class="mono">FARE INTELLIGENCE</span>
+                  </div>
+                </div>
+                <div class="vis-bars">
+                  <div class="vis-row mono"><span>DATA PIPELINE</span><span>PYTHON</span></div>
+                  <div class="vis-row mono"><span>PREDICTION LAYER</span><span>MODEL</span></div>
+                  <div class="vis-row mono"><span>INTERFACE</span><span>STREAMLIT</span></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 — HydroGuard -->
+          <article class="project-card reveal">
+            <div class="card-info">
+              <div class="card-top mono">
+                <span class="red-text">02</span>
+                <span>&middot;</span>
+                <span>ARDUINO &amp; IOT</span>
+              </div>
+              <h3>HydroGuard</h3>
+              <p class="card-problem">
+                <strong>Problem:</strong> Manual water-tank monitoring frequently leads to avoidable overflow, water wastage, and dry-run pump wear.
+              </p>
+              <p class="card-desc">
+                An Arduino-based smart water management system engineered for automated water-level monitoring and controlled pump operation.
+              </p>
+              <ul class="card-features">
+                <li><strong>Key features:</strong> Continuous water-level monitoring logic and automated pump-control response.</li>
+                <li><strong>Contribution:</strong> Hardware integration, Arduino control logic, and system prototyping.</li>
+              </ul>
+              <div class="chip-row">
+                <span class="chip">Arduino</span>
+                <span class="chip">IoT</span>
+                <span class="chip">Embedded Logic</span>
+                <span class="chip">Pump Control</span>
+              </div>
+              <p class="card-note mono">Hardware photos &amp; documentation pending upload.</p>
+            </div>
+
+            <div class="card-vis" aria-hidden="true">
+              <div class="vis-inner">
+                <div class="vis-top mono">
+                  <span>HYDROGUARD // IOT</span>
+                  <span>AUTO CONTROL</span>
+                </div>
+                <div class="vis-tank-wrap">
+                  <div class="vis-tank">
+                    <div class="vis-water"></div>
+                    <span class="mono vis-tank-mark">HIGH</span>
+                    <span class="mono vis-tank-mark low">LOW</span>
+                  </div>
+                  <div class="vis-metrics">
+                    <div class="vis-pill mono">SENSOR READ</div>
+                    <div class="vis-pill mono">ARDUINO MCU</div>
+                    <div class="vis-pill mono active">PUMP LOGIC</div>
+                  </div>
+                </div>
+                <p class="vis-caption mono">AUTOMATED LEVEL MONITORING &amp; CONTROL</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 9 — CERTIFICATIONS (Reference Proof of Work)
+         =================================================== -->
+    <section class="section awards-section" id="certifications">
+      <div class="awards-rays" aria-hidden="true"></div>
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(08)</span> &mdash; CERTIFICATIONS</p>
+          <h2 class="sec-title">PROOF OF <span class="red-text">LEARNING.</span></h2>
+          <p class="body-copy">
+            Deduplicated, verified credentials sourced directly from original certificate files. Click any card&rsquo;s preview button to inspect the certificate.
+          </p>
+        </div>
+
+        <!-- 4 alternating red/black metric cards echoing reference -->
+        <div class="flips-grid reveal">
+          <div class="flip-card flip-red">
+            <div class="flip-num">24</div>
+            <div class="mono flip-label">UNIQUE CERTIFICATES</div>
+          </div>
+          <div class="flip-card flip-dark">
+            <div class="flip-num">8+</div>
+            <div class="mono flip-label">ISSUING ORGANISATIONS</div>
+          </div>
+          <div class="flip-card flip-red">
+            <div class="flip-num">13</div>
+            <div class="mono flip-label">CANVA SUB-COURSES</div>
+          </div>
+          <div class="flip-card flip-dark">
+            <div class="flip-num">2026</div>
+            <div class="mono flip-label">MOST RECENT CREDENTIALS</div>
+          </div>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter certifications">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (24)</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Cloud</button>
+          <button type="button" class="filter-btn" data-filter="data" role="tab" aria-selected="false">Programming &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="security" role="tab" aria-selected="false">Security &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="creative" role="tab" aria-selected="false">Design &amp; Communication</button>
+        </div>
+
+        <!-- Verified Certificate Grid -->
+        <div class="certs-grid" id="certsGrid">
+          <!-- AI & Cloud -->
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">AI &amp; CLOUD</span>
+              <span class="cert-seal" aria-hidden="true">O</span>
+            </div>
+            <h3>Agentic AI Certified Foundations Associate</h3>
+            <p class="cert-issuer">Oracle University</p>
+            <p class="mono cert-date">Dec 11, 2026 &middot; ID: 103554207AAI26OFA</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/oracle-agentic-ai.jpg" data-cert-title="Agentic AI Certified Foundations Associate" data-cert-issuer="Oracle University" data-cert-date="December 11, 2026 (Valid until Dec 2028)">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">DATABASE &amp; AI</span>
+              <span class="cert-seal" aria-hidden="true">O</span>
+            </div>
+            <h3>Oracle AI Database Certified Foundations Associate</h3>
+            <p class="cert-issuer">Oracle University</p>
+            <p class="mono cert-date">Oct 02, 2026 &middot; ID: 103554207OCI26DCFA</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/oracle-ai-database.jpg" data-cert-title="Oracle AI Database Certified Foundations Associate" data-cert-issuer="Oracle University" data-cert-date="October 02, 2026 (Valid until Oct 2028)">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">DATABASES</span>
+              <span class="cert-seal" aria-hidden="true">M</span>
+            </div>
+            <h3>Introduction to Databases</h3>
+            <p class="cert-issuer">Meta &middot; Coursera</p>
+            <p class="mono cert-date">Dec 20, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/meta-intro-databases.jpg" data-cert-title="Introduction to Databases" data-cert-issuer="Meta via Coursera" data-cert-date="December 20, 2026" data-cert-verify="https://coursera.org/verify/6VQQPHX3QACM">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/6VQQPHX3QACM" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">ARTIFICIAL INTELLIGENCE</span>
+              <span class="cert-seal" aria-hidden="true">I</span>
+            </div>
+            <h3>AI for All</h3>
+            <p class="cert-issuer">Intel &middot; Skill India Digital Hub</p>
+            <p class="mono cert-date">Nov 23, 2026 &middot; 4 Hours</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/intel-ai-for-all.jpg" data-cert-title="AI for All" data-cert-issuer="Intel Technology India / Skill India Digital Hub" data-cert-date="November 23, 2026">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">ARTIFICIAL INTELLIGENCE</span>
+              <span class="cert-seal" aria-hidden="true">G</span>
+            </div>
+            <h3>Introduction to AI</h3>
+            <p class="cert-issuer">Google &middot; Coursera</p>
+            <p class="mono cert-date">Jul 15, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/google-intro-ai.jpg" data-cert-title="Introduction to AI" data-cert-issuer="Google via Coursera" data-cert-date="July 15, 2026" data-cert-verify="https://coursera.org/verify/9ZAH033PYE3P">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/9ZAH033PYE3P" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">GENERATIVE AI</span>
+              <span class="cert-seal" aria-hidden="true">IBM</span>
+            </div>
+            <h3>Generative AI for UI/UX Design Specialization</h3>
+            <p class="cert-issuer">IBM &amp; SkillUp &middot; Coursera (3 Courses)</p>
+            <p class="mono cert-date">Jul 15, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/ibm-skillup-genai-uiux-spec.jpg" data-cert-title="Generative AI for UI/UX Design Specialization" data-cert-issuer="IBM &amp; SkillUp via Coursera" data-cert-date="July 15, 2026" data-cert-verify="https://coursera.org/verify/specialization/NUP43RSM55FM">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/specialization/NUP43RSM55FM" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">GENERATIVE AI</span>
+              <span class="cert-seal" aria-hidden="true">IBM</span>
+            </div>
+            <h3>Generative AI: Introduction and Applications</h3>
+            <p class="cert-issuer">IBM &middot; Coursera</p>
+            <p class="mono cert-date">Jul 15, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/ibm-genai-intro.jpg" data-cert-title="Generative AI: Introduction and Applications" data-cert-issuer="IBM via Coursera" data-cert-date="July 15, 2026" data-cert-verify="https://coursera.org/verify/GLUY4QN0IHVD">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/GLUY4QN0IHVD" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">GENERATIVE AI</span>
+              <span class="cert-seal" aria-hidden="true">IBM</span>
+            </div>
+            <h3>Generative AI: Prompt Engineering Basics</h3>
+            <p class="cert-issuer">IBM &middot; Coursera</p>
+            <p class="mono cert-date">Jun 02, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/ibm-prompt-engineering.jpg" data-cert-title="Generative AI: Prompt Engineering Basics" data-cert-issuer="IBM via Coursera" data-cert-date="June 02, 2026" data-cert-verify="https://coursera.org/verify/1NGKV105M1MF">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/1NGKV105M1MF" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="ai">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">GENERATIVE AI</span>
+              <span class="cert-seal" aria-hidden="true">UM</span>
+            </div>
+            <h3>Generative AI Essentials: Overview and Impact</h3>
+            <p class="cert-issuer">University of Michigan &middot; Coursera</p>
+            <p class="mono cert-date">Jun 24, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/umich-genai-essentials.jpg" data-cert-title="Generative AI Essentials: Overview and Impact" data-cert-issuer="University of Michigan via Coursera" data-cert-date="June 24, 2026" data-cert-verify="https://coursera.org/verify/SUA9GSHC6KD8">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/SUA9GSHC6KD8" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <!-- Programming & Data -->
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">PYTHON</span>
+              <span class="cert-seal" aria-hidden="true">IS</span>
+            </div>
+            <h3>Programming Fundamentals using Python &ndash; Part 1</h3>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="mono cert-date">Jul 06, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/infosys-python-1.jpg" data-cert-title="Programming Fundamentals using Python - Part 1" data-cert-issuer="Infosys Springboard" data-cert-date="July 06, 2026" data-cert-verify="https://verify.onwingspan.com">Preview &#8599;</button>
+              <a href="https://verify.onwingspan.com" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">PYTHON</span>
+              <span class="cert-seal" aria-hidden="true">IS</span>
+            </div>
+            <h3>Programming Fundamentals using Python &ndash; Part 2</h3>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="mono cert-date">Jul 06, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/infosys-python-2.jpg" data-cert-title="Programming Fundamentals using Python - Part 2" data-cert-issuer="Infosys Springboard" data-cert-date="July 06, 2026" data-cert-verify="https://verify.onwingspan.com">Preview &#8599;</button>
+              <a href="https://verify.onwingspan.com" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">SQL</span>
+              <span class="cert-seal" aria-hidden="true">HR</span>
+            </div>
+            <h3>SQL (Basic)</h3>
+            <p class="cert-issuer">HackerRank</p>
+            <p class="mono cert-date">Jun 04, 2026 &middot; ID: 73E11F203A21</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/hackerrank-sql-basic.jpg" data-cert-title="SQL (Basic) Skill Certification" data-cert-issuer="HackerRank" data-cert-date="June 04, 2026">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">DBMS</span>
+              <span class="cert-seal" aria-hidden="true">SA</span>
+            </div>
+            <h3>CS403: Introduction to Modern Database Systems</h3>
+            <p class="cert-issuer">Saylor Academy &middot; Grade: 90.00% (29 hrs)</p>
+            <p class="mono cert-date">Feb 19, 2026 &middot; ID: 2398255404HK</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/saylor-modern-databases.jpg" data-cert-title="CS403: Introduction to Modern Database Systems" data-cert-issuer="Saylor Academy" data-cert-date="February 19, 2026 · Grade 90%">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">C PROGRAMMING</span>
+              <span class="cert-seal" aria-hidden="true">LV</span>
+            </div>
+            <h3>C Language Course</h3>
+            <p class="cert-issuer">LearnVern</p>
+            <p class="mono cert-date">Jan 27, 2026 &middot; ID: CAN_44993728260543</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/learnvern-c-language.jpg" data-cert-title="C Language Course" data-cert-issuer="LearnVern Pvt. Ltd." data-cert-date="Dec 2, 2025 – Jan 27, 2026" data-cert-verify="https://www.learnvern.com/certificate">Preview &#8599;</button>
+              <a href="https://www.learnvern.com/certificate" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="data">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">SOFTWARE ENG.</span>
+              <span class="cert-seal" aria-hidden="true">IBM</span>
+            </div>
+            <h3>Introduction to Software Engineering</h3>
+            <p class="cert-issuer">IBM &middot; Coursera</p>
+            <p class="mono cert-date">Jun 04, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/ibm-software-engineering.jpg" data-cert-title="Introduction to Software Engineering" data-cert-issuer="IBM via Coursera" data-cert-date="June 04, 2026" data-cert-verify="https://coursera.org/verify/0UKZFYYCCKZ4">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/0UKZFYYCCKZ4" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <!-- Security & Systems -->
+          <article class="cert-card" data-category="security">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">NETWORKING</span>
+              <span class="cert-seal" aria-hidden="true">G</span>
+            </div>
+            <h3>The Bits and Bytes of Computer Networking</h3>
+            <p class="cert-issuer">Google &middot; Coursera</p>
+            <p class="mono cert-date">Jul 05, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/google-networking.jpg" data-cert-title="The Bits and Bytes of Computer Networking" data-cert-issuer="Google via Coursera" data-cert-date="July 05, 2026" data-cert-verify="https://coursera.org/verify/ZI25Q24UKWNN">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/ZI25Q24UKWNN" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="security">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">CYBERSECURITY</span>
+              <span class="cert-seal" aria-hidden="true">G</span>
+            </div>
+            <h3>Foundations of Cybersecurity</h3>
+            <p class="cert-issuer">Google &middot; Coursera</p>
+            <p class="mono cert-date">Jun 23, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/google-cybersecurity.jpg" data-cert-title="Foundations of Cybersecurity" data-cert-issuer="Google via Coursera" data-cert-date="June 23, 2026" data-cert-verify="https://coursera.org/verify/FG8NP3PKKJ3X">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/FG8NP3PKKJ3X" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="security">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">CYBERSECURITY</span>
+              <span class="cert-seal" aria-hidden="true">IS</span>
+            </div>
+            <h3>Introduction to Cyber Security</h3>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <p class="mono cert-date">Mar 25, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/infosys-cybersecurity.jpg" data-cert-title="Introduction to Cyber Security" data-cert-issuer="Infosys Springboard" data-cert-date="March 25, 2026" data-cert-verify="https://verify.onwingspan.com">Preview &#8599;</button>
+              <a href="https://verify.onwingspan.com" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="security">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">AWARENESS QUIZ</span>
+              <span class="cert-seal" aria-hidden="true">MY</span>
+            </div>
+            <h3>Cyber Security Awareness Quiz &ndash; 2026</h3>
+            <p class="cert-issuer">MYBharat &middot; CIBM Manipal</p>
+            <p class="mono cert-date">Dec 20, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/mybharat-cyber-quiz-2026.jpg" data-cert-title="Cyber Security Awareness Quiz - 2026" data-cert-issuer="MYBharat / Ministry of Youth Affairs &amp; Sports &amp; CIBM" data-cert-date="December 20, 2026">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <!-- Design & Communication -->
+          <article class="cert-card" data-category="creative">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">DESIGN</span>
+              <span class="cert-seal" aria-hidden="true">C</span>
+            </div>
+            <h3>Canva Essentials Professional Certificate</h3>
+            <p class="cert-issuer">Coursera &middot; 13-Course Series</p>
+            <p class="mono cert-date">Jul 03, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/canva-essentials.jpg" data-cert-title="Canva Essentials Professional Certificate (13 Courses)" data-cert-issuer="Coursera" data-cert-date="July 03, 2026" data-cert-verify="https://coursera.org/verify/professional-cert/6GTKB82Q4EE0">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/professional-cert/6GTKB82Q4EE0" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="creative">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">CONTENT STRATEGY</span>
+              <span class="cert-seal" aria-hidden="true">A</span>
+            </div>
+            <h3>Social Media Content and Strategy</h3>
+            <p class="cert-issuer">Adobe &middot; Coursera</p>
+            <p class="mono cert-date">Jul 15, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/adobe-social-media.jpg" data-cert-title="Social Media Content and Strategy" data-cert-issuer="Adobe via Coursera" data-cert-date="July 15, 2026" data-cert-verify="https://coursera.org/verify/VT074C7SMCDW">Preview &#8599;</button>
+              <a href="https://coursera.org/verify/VT074C7SMCDW" target="_blank" rel="noopener noreferrer" class="verify-link">Verify &#8599;</a>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="creative">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">COMMUNICATION</span>
+              <span class="cert-seal" aria-hidden="true">MS</span>
+            </div>
+            <h3>English Skills For Youth</h3>
+            <p class="cert-issuer">Microsoft &middot; Skill India Digital Hub</p>
+            <p class="mono cert-date">Nov 24, 2026 &middot; 45 Hours</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/microsoft-english-skills.jpg" data-cert-title="English Skills For Youth" data-cert-issuer="Microsoft / Skill India Digital Hub" data-cert-date="November 24, 2026 · 45 Hours">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="creative">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">PHOTOGRAPHY</span>
+              <span class="cert-seal" aria-hidden="true">NSDC</span>
+            </div>
+            <h3>Digital Photography</h3>
+            <p class="cert-issuer">NSDC &middot; Skill India Digital Hub</p>
+            <p class="mono cert-date">Nov 24, 2026</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/nsdc-digital-photography.jpg" data-cert-title="Digital Photography" data-cert-issuer="NSDC / Skill India Digital Hub" data-cert-date="November 24, 2026">Preview &#8599;</button>
+            </div>
+          </article>
+
+          <article class="cert-card" data-category="creative">
+            <div class="cert-card-top">
+              <span class="mono cert-cat">PERSONAL DEV.</span>
+              <span class="cert-seal" aria-hidden="true">TV</span>
+            </div>
+            <h3>Building Positive Attitude (MOOC)</h3>
+            <p class="cert-issuer">Tech Veda &middot; 6 Hours (Proctored)</p>
+            <p class="mono cert-date">Oct 29, 2025 &middot; ID: TV/OCT25/BPA/A126</p>
+            <div class="cert-actions">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/techveda-positive-attitude.jpg" data-cert-title="Building Positive Attitude MOOC" data-cert-issuer="Tech Veda" data-cert-date="October 29, 2025">Preview &#8599;</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="cert-footnote mono reveal">
+          Note: The 13 individual Canva sub-courses and SkillUp&rsquo;s sub-course are consolidated under their parent certificates above to avoid duplicates.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 10 — ACHIEVEMENTS & PARTICIPATION
+         =================================================== -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(09)</span> &mdash; ACHIEVEMENTS &amp; PARTICIPATION</p>
+          <h2 class="sec-title">RECOGNITION &amp; <span class="red-text">CONFERENCES.</span></h2>
+        </div>
+
+        <div class="ach-list">
+          <article class="ach-row ach-highlight reveal">
+            <span class="mono ach-num">01</span>
+            <div class="ach-main">
+              <h3>1st Runner-Up &mdash; Nasha Mukt Yuva Reel Competition</h3>
+              <p class="ach-sub">Mera Yuva Bharat (Kapurthala) &middot; LPU &middot; 2026</p>
+              <p>Recognized for creative presentation and visual storytelling in the short film / reel competition under Nasha Mukt Yuva for Viksit Bharat-2026.</p>
+            </div>
+            <div class="ach-action">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/mybharat-nasha-mukt-2026.jpg" data-cert-title="Nasha Mukt Yuva for Viksit Bharat - 2026" data-cert-issuer="Mera Yuva Bharat - Kapurthala" data-cert-date="04 Aug 2026 (Participation Cert)">Participation Cert &#8599;</button>
+            </div>
+          </article>
+
+          <article class="ach-row reveal">
+            <span class="mono ach-num">02</span>
+            <div class="ach-main">
+              <h3>ASMUN 6.0 Delegate &mdash; UNGA-SOCHUM</h3>
+              <p class="ach-sub">Apeejay School, Mahavir Marg &middot; 1&ndash;2 Aug 2025</p>
+              <p>Represented Turkey in the UNGA-SOCHUM committee, engaging in debate, negotiation, and collaborative resolution drafting on global issues.</p>
+            </div>
+            <div class="ach-action">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/asmun-6.jpg" data-cert-title="ASMUN 6.0 — Delegate (UNGA-SOCHUM)" data-cert-issuer="Apeejay School, Mahavir Marg" data-cert-date="1–2 Aug 2025">View Cert &#8599;</button>
+            </div>
+          </article>
+
+          <article class="ach-row reveal">
+            <span class="mono ach-num">03</span>
+            <div class="ach-main">
+              <h3>Participant &mdash; Influencer Summit, Cordia MUN 2025</h3>
+              <p class="ach-sub">Social House Learning &middot; LPU, Jalandhar &middot; 24&ndash;25 Oct 2025</p>
+              <p>Participated in the Influencer Summit discussing digital influence, public communication, and contemporary social topics.</p>
+            </div>
+            <div class="ach-action">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/cordiamun-2025.jpg" data-cert-title="Cordia MUN 2025 — Influencer Summit" data-cert-issuer="Social House Learning, LPU" data-cert-date="24–25 Oct 2025">View Cert &#8599;</button>
+            </div>
+          </article>
+
+          <article class="ach-row reveal">
+            <span class="mono ach-num">04</span>
+            <div class="ach-main">
+              <h3>Gyandeep Educational Outreach Drives</h3>
+              <p class="ach-sub">LPU NSS &middot; Aug 2026</p>
+              <p>Conducted interactive teaching and awareness sessions supporting school students through the LPU NSS Gyandeep Project (certificates issued for 22 Aug and 29 Aug 2026 sessions).</p>
+            </div>
+            <div class="ach-action">
+              <button type="button" class="doc-btn" data-cert-src="assets/certificates/lpu-nss-gyandeep-aug29.jpg" data-cert-title="Gyandeep Project of LPU NSS" data-cert-issuer="LPU NSS, Student Welfare Wing" data-cert-date="29 Aug 2026">View Cert &#8599;</button>
+            </div>
+          </article>
+
+          <article class="ach-row reveal">
+            <span class="mono ach-num">05</span>
+            <div class="ach-main">
+              <h3>Youth Leadership &amp; Awareness Participation</h3>
+              <p class="ach-sub">National &amp; University Initiatives &middot; 2025&ndash;2026</p>
+              <p>Active participant in Viksit Bharat Yuva Samvaad (Samvidhan Diwas Edition), NSS Khelo India Dialogue, DYA Youth Talk on Yashoda AI (NCW), and Yudh Nasheya Virudh regional awareness rallies.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 11 — FUTURE GOALS & GROWTH OPPORTUNITIES
+         =================================================== -->
+    <section class="section goals-section" id="goals">
+      <div class="container">
+        <div class="sec-header reveal">
+          <p class="mono label"><span class="idx">(10)</span> &mdash; FUTURE GOALS &amp; GROWTH</p>
+          <h2 class="sec-title">WHERE I&rsquo;M <span class="red-text">HEADED.</span></h2>
+          <p class="body-copy">
+            Focused on steady technical growth, practical building, and real-world software engineering experience.
+          </p>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card reveal">
+            <span class="mono label"><span class="idx">01</span> &mdash; SHORT-TERM FOCUS</span>
+            <h3>Build Fundamentals &amp; Ship Real Projects</h3>
+            <ul>
+              <li>Strengthen core programming, problem-solving, and SQL/database fluency through consistent practice.</li>
+              <li>Expand practical experience with Python, web development, and hands-on software projects.</li>
+              <li>Transition into industry learning through internships, including the upcoming AI/ML internship opportunity.</li>
+              <li>Keep improving technical communication, teamwork, and self-management.</li>
+            </ul>
+          </article>
+
+          <article class="goal-card goal-card-accent reveal">
+            <span class="mono label"><span class="idx">02</span> &mdash; LONG-TERM DIRECTION</span>
+            <h3>Grow Into Software &amp; AI Engineering</h3>
+            <ul>
+              <li>Build a reliable career in software development grounded in clean engineering fundamentals.</li>
+              <li>Deepen applied skills in artificial intelligence, machine learning, and emerging technologies.</li>
+              <li>Combine analytical thinking with user-centered design and creative storytelling to build thoughtful products.</li>
+              <li>Stay adaptable and committed to continuous learning as tools and ecosystems evolve.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 12 — CREATIVE PORTFOLIO (@hazeinmono)
+         =================================================== -->
+    <section class="section creative-section" id="creative">
+      <div class="container">
+        <div class="creative-card reveal">
+          <div class="creative-copy">
+            <p class="mono label"><span class="idx">(11)</span> &mdash; CREATIVE PORTFOLIO</p>
+            <h2 class="sec-title">HAZE IN <span class="red-text">MONO.</span></h2>
+            <p class="body-copy">
+              Alongside computer science, I explore photography, monochrome aesthetics, campus event coverage, and short-form visual storytelling under <strong>@hazeinmono</strong> &mdash; conceptualizing, shooting, and editing reels independently.
+            </p>
+            <div class="hero-ctas">
+              <a href="https://www.instagram.com/hazeinmono/" target="_blank" rel="noopener noreferrer" class="btn btn-red">
+                <span class="btn-fill" aria-hidden="true"></span>
+                <span class="btn-label">Visit @hazeinmono</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="creative-frame" aria-hidden="true">
+            <div class="viewfinder">
+              <span class="vf-corner tl"></span>
+              <span class="vf-corner tr"></span>
+              <span class="vf-corner bl"></span>
+              <span class="vf-corner br"></span>
+              <div class="vf-center">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1"></circle>
+                </svg>
+                <span class="vf-handle">@HAZEINMONO</span>
+                <span class="mono vf-meta">PHOTOGRAPHY &middot; REELS &middot; VISUAL STORIES</span>
+              </div>
+              <span class="mono vf-tag top-left">REC &bull; MONO</span>
+              <span class="mono vf-tag bottom-right">INSTAGRAM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 13 & 14 — CONTACT & FOOTER (Red Takeover)
+         =================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-words" aria-hidden="true">
+        LET&rsquo;S<br />TALK
+      </div>
+
+      <div class="container contact-inner">
+        <div class="contact-top">
+          <p class="mono label label-light">
+            <span class="idx-white">(12)</span> &mdash; CONTACT
+          </p>
+          <p class="contact-lead">
+            Open to internships, collaborative software projects, student communities, and creative opportunities.
+          </p>
+        </div>
+
+        <div class="contact-bottom">
+          <div class="contact-row">
+            <div class="contact-email-col">
+              <span class="mono email-eyebrow">EMAIL DIRECTLY</span>
+              <a href="mailto:harmankhaira202114@gmail.com" class="mail-link" aria-label="Send email to harmankhaira202114@gmail.com">
+                harmankhaira202114<span>@gmail.com</span>
+              </a>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/harmankhaira24/" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-link-left">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg>
+                  <span>LinkedIn</span>
+                </span>
+                <span class="c-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://github.com/harmankhaira24" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-link-left">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.21 10.21 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
+                  <span>GitHub</span>
+                </span>
+                <span class="c-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://unstop.com/u/harmakha67239" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-link-left">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5v9a7 7 0 0 0 14 0V5"/></svg>
+                  <span>Unstop</span>
+                </span>
+                <span class="c-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <a href="https://www.instagram.com/hazeinmono/" target="_blank" rel="noopener noreferrer" class="c-link">
+                <span class="c-link-left">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+                  <span>Instagram (@hazeinmono)</span>
+                </span>
+                <span class="c-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <div class="foot-left mono">
+              &copy; 2026 HARMANJIT KAUR KHAIRA &middot; PUNJAB, INDIA
+            </div>
+            <nav class="foot-nav mono" aria-label="Footer navigation">
+              <a href="#about">ABOUT</a>
+              <a href="#projects">PROJECTS</a>
+              <a href="#certifications">CERTIFICATIONS</a>
+              <a href="#creative">CREATIVE</a>
+            </nav>
+            <button type="button" class="back-top mono" id="backToTop">
+              BACK TO TOP <span aria-hidden="true">&uarr;</span>
+            </button>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Preview Lightbox Modal -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" aria-hidden="true">
+    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+    <div class="cert-modal-dialog">
+      <div class="cert-modal-head">
+        <div>
+          <h3 id="certModalTitle">Certificate Preview</h3>
+          <p class="mono" id="certModalMeta"></p>
+        </div>
+        <button type="button" class="cert-modal-close" id="certModalClose" aria-label="Close certificate preview">&times;</button>
+      </div>
+      <div class="cert-modal-body">
+        <img id="certModalImg" src="" alt="Certificate document preview" />
+      </div>
+      <div class="cert-modal-foot">
+        <a id="certModalVerify" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-red btn-sm" hidden>
+          <span class="btn-fill" aria-hidden="true"></span>
+          <span class="btn-label">Verify Online &#8599;</span>
+        </a>
+        <button type="button" class="btn btn-line btn-sm" id="certModalDone">
+          <span class="btn-fill" aria-hidden="true"></span>
+          <span class="btn-label">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
